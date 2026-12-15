@@ -1,5 +1,5 @@
 package,URI,label,comment,isVisible,abbrev
-domain#000000,domain#000000,N/A,12345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678,TRUE,
+domain#000000,domain#000000,AbsoluteErrorMagnitude,12345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678123456781234567812345678,TRUE,
 package#AIHarms,domain#AbsoluteErrorMagnitude,AbsoluteErrorMagnitude,"The absolute difference between predicted and actual values has increased to an unacceptable amount, hence giving an absolute-error magnitude.",TRUE,
 package#AIHarms,domain#ForecastBias,ForecastBias,"Signed forecast errors are persistently concentrated in one direction, with their mean shifted unacceptably away from zero.",TRUE,
 package#AIHarms,domain#LossOfAccuracy,LossOfAccuracy,Signifies that data is incorrect when compared with reality.,TRUE,
@@ -13,6 +13,7 @@ package#AIHarms,domain#LossOfDiscreteLabelCorrectnessAndAgreement,LossOfDiscrete
 package#AIHarms,domain#LossOfDistributiveFairness,LossOfDistributiveFairness,There is a loss of fairness in the outcomes and the allocation of benefits and burdens across different groups.,TRUE,
 package#AIHarms,domain#LossOfEmpiricalAdversarialRobustness,LossOfEmpiricalAdversarialRobustness,"An unacceptable proportion of adversarial attacks successfully achieve their objectives, hence giving a loss of empirical adversarial robustness.",TRUE,
 package#AIHarms,domain#LossOfEquality,LossOfEquality,Different groups of people receive different share or treatment rather than there being the sameness of allocation.,TRUE,
+package#AIHarms,domain#LossOfExplainability,LossOfExplainability,"The AI System provides a clear account of how it reached its result, including the mechanisms, factors, and rationale behind the result.",TRUE,
 package#AIHarms,domain#LossOfFairEqualityOfOpportunity,LossOfFairEqualityOfOpportunity,Positions and opportunities are not open under genuinely fair conditions.,TRUE,
 package#AIHarms,domain#LossOfFairProcessing,LossOfFairProcessing,"Inputs to the process are processed such that the resulting outputs are unduly detrimental, lack equality or equity, or have harmful bias or discrimination.",TRUE,
 package#AIHarms,domain#LossOfFairness,LossOfFairness,"Equality or equity is not represented within the data, with issues such as harmful bias or discrimination present.",TRUE,
@@ -30,6 +31,7 @@ package#AIHarms,domain#LossOfPredictionStabilityAndLocalSensitivity,LossOfPredic
 package#AIHarms,domain#LossOfPredictiveValueAccuracy,LossOfPredictiveValueAccuracy,"A significant proportion of predictions to a class are incorrect, hence giving a loss of predictive-value accuracy.",TRUE,
 package#AIHarms,domain#LossOfProceduralFairness,LossOfProceduralFairness,There is a loss of fairness in the procedures and processes used to reach a decision.,TRUE,
 package#AIHarms,domain#LossOfRobustness,LossOfRobustness,"The AI or ML system is unable to maintain a stable, reliable and acceptable performance when faced with input perturbations, noise, distribution shifts, unexpected conditions or deliberate adversarial attacks.",TRUE,
+package#AIHarms,domain#LossOfSafety,LossOfSafety,"Unacceptable harm is caused to people, property, or the environment.",TRUE,
 package#AIHarms,domain#LossOfSinglePerturbationRelativePerformance,LossOfSinglePerturbationRelativePerformance,"An unacceptable proportion of clean-data performance is lost due to a specified perturbation being applied, hence giving a loss of single-perturbation relative performance.",TRUE,
 package#AIHarms,domain#LossOfWholeMatrixAssociationOrAgreement,LossOfWholeMatrixAssociationOrAgreement,"The overall correspondence between predicted and ground-truth assignments has weakened across the complete confusion matrix, hence giving a loss of whole-matric association or agreement.",TRUE,
 package#AIHarms,domain#SignedEventTimingError,SignedEventTimingError,"The predicted event time has moved unacceptably from the actual event time in either direction, giving an unacceptable temporal misalignment, hence giving a signed event-timing error.",TRUE,

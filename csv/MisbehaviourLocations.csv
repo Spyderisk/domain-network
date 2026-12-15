@@ -14,6 +14,7 @@ package#AIHarms,domain#LossOfDiscreteLabelCorrectnessAndAgreement,domain#Data
 package#AIHarms,domain#LossOfDistributiveFairness,domain#Data
 package#AIHarms,domain#LossOfEmpiricalAdversarialRobustness,domain#MLModel
 package#AIHarms,domain#LossOfEquality,domain#Data
+package#AIHarms,domain#LossOfExplainability,domain#MLModel
 package#AIHarms,domain#LossOfFairEqualityOfOpportunity,domain#Data
 package#AIHarms,domain#LossOfFairProcessing,domain#MLModel
 package#AIHarms,domain#LossOfFairProcessing,domain#MLTrainingAlgorithm
@@ -32,6 +33,7 @@ package#AIHarms,domain#LossOfPredictionStabilityAndLocalSensitivity,domain#MLMod
 package#AIHarms,domain#LossOfPredictiveValueAccuracy,domain#Data
 package#AIHarms,domain#LossOfProceduralFairness,domain#Data
 package#AIHarms,domain#LossOfRobustness,domain#MLModel
+package#AIHarms,domain#LossOfSafety,domain#MLModel
 package#AIHarms,domain#LossOfSinglePerturbationRelativePerformance,domain#MLModel
 package#AIHarms,domain#LossOfWholeMatrixAssociationOrAgreement,domain#Data
 package#AIHarms,domain#SignedEventTimingError,domain#Data

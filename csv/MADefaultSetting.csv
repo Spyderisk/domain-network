@@ -136,6 +136,7 @@ package#AIHarms,domain#MADS-LossOfEquality-SensedData,domain#SensedData,domain#L
 package#AIHarms,domain#MADS-LossOfEquality-SensitiveData,domain#SensitiveData,domain#LossOfEquality,domain#ImpactLevelNegligible
 package#AIHarms,domain#MADS-LossOfEquality-SpamData,domain#SpamData,domain#LossOfEquality,domain#ImpactLevelNegligible
 package#AIHarms,domain#MADS-LossOfEquality-SpecialCategoryData,domain#SpecialCategoryData,domain#LossOfEquality,domain#ImpactLevelNegligible
+package#AIHarms,domain#MADS-LossOfExplainability-MLModel,domain#MLModel,domain#LossOfExplainability,domain#ImpactLevelMedium
 package#AIHarms,domain#MADS-LossOfExploitTW-MLModel,domain#MLModel,domain#LossOfExploitTW,domain#ImpactLevelNegligible
 package#AIHarms,domain#MADS-LossOfExploitTW-MLTrainingAlgorithm,domain#MLTrainingAlgorithm,domain#LossOfExploitTW,domain#ImpactLevelNegligible
 package#AIHarms,domain#MADS-LossOfExtrinsicTW-MLModel,domain#MLModel,domain#LossOfExtrinsicTW,domain#ImpactLevelNegligible
@@ -250,6 +251,7 @@ package#AIHarms,domain#MADS-LossOfProceduralFairness-SpecialCategoryData,domain#
 package#AIHarms,domain#MADS-LossOfReliability-MLModel,domain#MLModel,domain#LossOfReliability,domain#ImpactLevelNegligible
 package#AIHarms,domain#MADS-LossOfReliability-MLTrainingAlgorithm,domain#MLTrainingAlgorithm,domain#LossOfReliability,domain#ImpactLevelNegligible
 package#AIHarms,domain#MADS-LossOfRobustness-MLModel,domain#MLModel,domain#LossOfRobustness,domain#ImpactLevelMedium
+package#AIHarms,domain#MADS-LossOfSafety-MLModel,domain#MLModel,domain#LossOfSafety,domain#ImpactLevelMedium
 package#AIHarms,domain#MADS-LossOfSinglePerturbationRelativePerformance-MLModel,domain#MLModel,domain#LossOfSinglePerturbationRelativePerformance,domain#ImpactLevelMedium
 package#AIHarms,domain#MADS-LossOfTimeliness-MLModel,domain#MLModel,domain#LossOfTimeliness,domain#ImpactLevelNegligible
 package#AIHarms,domain#MADS-LossOfTimeliness-MLTrainingAlgorithm,domain#MLTrainingAlgorithm,domain#LossOfTimeliness,domain#ImpactLevelNegligible
