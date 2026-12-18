@@ -2,6 +2,7 @@ package,URI,metaLocatedAt
 domain#000000,domain#000000,domain#Data
 package#AIHarms,domain#AbsoluteErrorMagnitude,domain#Data
 package#AIHarms,domain#ForecastBias,domain#Data
+package#AIHarms,domain#LossOfAccountability,domain#MLModel
 package#AIHarms,domain#LossOfAccuracy,domain#Data
 package#AIHarms,domain#LossOfAccurateProcessing,domain#MLModel
 package#AIHarms,domain#LossOfAccurateProcessing,domain#MLTrainingAlgorithm
@@ -22,6 +23,7 @@ package#AIHarms,domain#LossOfFairness,domain#Data
 package#AIHarms,domain#LossOfFairnessInAccuracy,domain#Data
 package#AIHarms,domain#LossOfForecastSpecificTemporalAccuracy,domain#Data
 package#AIHarms,domain#LossOfHorizonOrTimepointSpecificAccuracy,domain#Data
+package#AIHarms,domain#LossOfInterpretability,domain#Data
 package#AIHarms,domain#LossOfNumericPointPredictionAccuracy,domain#Data
 package#AIHarms,domain#LossOfOpportunityOrCapabilityFairness,domain#Data
 package#AIHarms,domain#LossOfOutputSensitivityOrConfidenceStability,domain#MLModel
@@ -35,6 +37,7 @@ package#AIHarms,domain#LossOfProceduralFairness,domain#Data
 package#AIHarms,domain#LossOfRobustness,domain#MLModel
 package#AIHarms,domain#LossOfSafety,domain#MLModel
 package#AIHarms,domain#LossOfSinglePerturbationRelativePerformance,domain#MLModel
+package#AIHarms,domain#LossOfTransparency,domain#MLModel
 package#AIHarms,domain#LossOfWholeMatrixAssociationOrAgreement,domain#Data
 package#AIHarms,domain#SignedEventTimingError,domain#Data
 package#AIHarms,domain#SquaredErrorMagnitude,domain#Data
